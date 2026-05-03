@@ -1,0 +1,90 @@
+*body{
+    margin: 0%;
+    padding: 0%;
+
+}
+
+.wholeBody{
+    height: 100vh;
+    width: 100%;
+    background-color: grey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+
+}
+
+.profileCard{
+    height: 400PX;
+    width: 275PX;
+    background-color: white;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.imageContainer{
+    height: 90px;
+    width: 90px;
+    border-radius: 50%;
+    background-color:red;
+    display: flex;
+    
+
+}
+
+& img{
+    height: 90px;
+    width: 90px;
+    border-radius: 90px;
+    object-fit: cover;
+    align-self: normal;
+}
+
+.infoContainer{
+    height: 40px;
+    width: 280px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: row;
+    align-items: center;
+    font-weight: 50px;
+    row-gap: 10px;
+
+    
+}
+
+.name{
+     font-family: 'Times New Roman', Times, serif;
+      font-weight: 400;
+      margin-bottom: 10px;
+
+
+}
+
+.rank{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+}
+
+.level{
+    font-family: 'Times New Roman', Times, serif;
+    margin-bottom: 10px;
+}
+
+button{
+    padding: 20% 40% 20% 40%; 
+    border-radius: 10px;
+    top: 10px;
+    width: 150px; 
+    padding: 10px 0; 
+    background-color: #9498f3;
+    border: none;
+}
